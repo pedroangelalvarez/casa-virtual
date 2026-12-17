@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "assets": "node scripts/build_assets.mjs",
     "build": "vite build",
     "preview": "vite preview"
   },

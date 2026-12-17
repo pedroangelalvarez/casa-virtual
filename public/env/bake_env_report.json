@@ -1,0 +1,36 @@
+{
+  "bounds_min": [
+    -10.39,
+    -4.31,
+    -0.22
+  ],
+  "bounds_max": [
+    4.41,
+    29.94,
+    2.8
+  ],
+  "probe": [
+    -2.99,
+    12.81,
+    1.6
+  ],
+  "samples": 48,
+  "resolution": [
+    1024,
+    512
+  ],
+  "outputs": {
+    "interior": {
+      "path": "/Users/pedroalvarez/Documents/Pruebas/Casa/casa-virtual/public/env/casa-interior.hdr",
+      "bytes": 1384001
+    },
+    "exterior": {
+      "path": "/Users/pedroalvarez/Documents/Pruebas/Casa/casa-virtual/public/env/casa-exterior.hdr",
+      "bytes": 423827
+    }
+  },
+  "seconds": {
+    "interior": 3.5,
+    "exterior": 3.3
+  }
+}
